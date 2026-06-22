@@ -5,14 +5,17 @@
   
 ## Introduction
 This repository has been superseded by the extended journal version: "TUNI: Unifying Pre-training and Fine-tuning with Modality-Aware Mutual Learning and Rectification for RGB-T Semantic Segmentation". Please refer to [TUNI-v2](https://github.com/xiaodonguo/TUNI-v2) for more training details.  
-The encoder models used in the journal and conference versions are slightly different; please refer to Line 125 of model.py for details. To reproduce the results reported in the conference paper, download the model code and pre-trained weights from this repository and replace the corresponding files accordingly.
-
 
 ## 🌟  NEWS
 ✨**2026-6-1**✨ : Extented version is accepted by IEEE T-CSVT.  
 ✨**2026-1-31**✨ : Conference paper is accpeted by ICRA 2026.
 
 ## Weights and results
+
+⚠️ Pay attention
+
+The encoder models used in the journal and conference versions are slightly different; please refer to **Line 125 of model.py** for details. To reproduce the results reported in the conference paper, download the model code and pre-trained weights from this repository and replace the corresponding files accordingly.
+
 The model weights and prediction images can be found [here](https://github.com/xiaodonguo/TUNI/releases/download/v1.0.0/TUNI.zip). 
 
 ## Citation
